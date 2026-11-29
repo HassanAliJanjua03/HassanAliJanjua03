@@ -1,71 +1,118 @@
-![Hassan Ali Janjua — Engineering portfolio](assets/portfolio-banner.svg)
+# Hi, I'm Hassan Ali Janjua
 
-# Hassan Ali Janjua
+**Mechatronics Engineer | Robotics, Control Systems & AI**
 
-**Mechatronics Engineer | Robotics, AI & Machine Vision | Control Systems**
+I'm currently pursuing my M2 in Mechatronics, Machine Vision and Artificial Intelligence at Université d’Évry Paris-Saclay, France.
 
-M2 student in Mechatronics, Machine Vision and Artificial Intelligence at Université d’Évry Paris-Saclay, France. Previously a Controls Engineer and Assistant Team Lead, working on building automation, system integration and remote commissioning.
+Before moving to France, I worked as a Controls Engineer at Blue Sky Automation, where I progressed to Assistant Team Lead. My work involved building automation, controller programming, system integration and remote commissioning.
 
-I enjoy connecting physical systems with software: from robot modeling and digital twins to feedback control, sensing and intelligent automation.
+I enjoy working on robots, particularly the part where mathematical models, control algorithms and mechanical designs come together on actual hardware. This GitHub is where I keep my university projects, simulations and things I'm working on as I learn.
 
-**Seeking a six-month engineering or research internship from February 2027 · Based in France · English-speaking, beginner French**
+**Currently looking for a six-month engineering or research internship from February 2027.**
 
-[Featured projects](#featured-engineering-projects) · [Technical toolkit](#technical-toolkit) · [Experience](#experience--education) · [All repositories](https://github.com/HassanAliJanjua03?tab=repositories)
-
-## Featured engineering projects
-
-| Project | Focus | Technologies |
-| --- | --- | --- |
-| [Digital Twin of a Robot Tower](https://github.com/HassanAliJanjua03/Final-Year-Project) | Physical-to-virtual robot integration | Unity, Arduino, GRBL, MATLAB, InfluxDB, Grafana |
-| [4-DOF Robotic Arm](https://github.com/HassanAliJanjua03/4-DOF-Robotic-Arm) | Manipulator and servo actuation | Arduino, MATLAB |
-| [HVAC Fuzzy Logic Control](https://github.com/HassanAliJanjua03/HVAC-System-Using-Fuzzy-Toolbox) | Intelligent building control | MATLAB, Fuzzy Logic Toolbox |
-| [Water Tank Level Monitoring](https://github.com/HassanAliJanjua03/Water-Level-in-a-Tank) | Process modeling and operator interface | Simulink, MATLAB |
-| [Ratchet Leadscrew Mechanism](https://github.com/HassanAliJanjua03/Design-and-Analysis-of-a-Ratchet-Leadscrew-Mechanism-) | Mechanical system modeling | MATLAB, Simulink |
-| [Fourier Signal Filtration](https://github.com/HassanAliJanjua03/-Signal-Filtration-using-Fourier-Transforms-in-Matlab) | Frequency-domain signal processing | MATLAB, FFT |
-
-### Hardware gallery
+## Robotics & digital twins
 
 <table>
-<tr>
-<td width="50%" align="center"><a href="https://github.com/HassanAliJanjua03/4-DOF-Robotic-Arm"><img src="https://raw.githubusercontent.com/HassanAliJanjua03/4-DOF-Robotic-Arm/main/20240505_144617.jpg" width="300" alt="Original four-degree-of-freedom robotic arm project photograph"></a><br><b>4-DOF Robotic Arm</b><br>Servo actuation and manipulator engineering</td>
-<td width="50%" align="center"><a href="https://github.com/HassanAliJanjua03/HeartBeat-Test"><img src="https://raw.githubusercontent.com/HassanAliJanjua03/HeartBeat-Test/main/PCB.jpg" width="300" alt="Original heartbeat test PCB photograph"></a><br><b>Heartbeat Test</b><br>Electronics and PCB prototyping</td>
-</tr>
+  <tr>
+    <td width="55%" align="center">
+      <a href="https://github.com/HassanAliJanjua03/UR5e-Intelligent-Robotic-Manipulation"><img src="https://raw.githubusercontent.com/HassanAliJanjua03/UR5e-Intelligent-Robotic-Manipulation/main/media/ur5e_simulation.png" width="100%" alt="UR5e robot during a MuJoCo simulation"></a>
+      <br><b>UR5e — MuJoCo simulation</b>
+    </td>
+    <td width="45%" align="center">
+      <a href="https://github.com/HassanAliJanjua03/4-DOF-Robotic-Arm"><img src="https://raw.githubusercontent.com/HassanAliJanjua03/4-DOF-Robotic-Arm/main/assets/report_hardware.jpg" width="100%" alt="Physical four-axis acrylic robotic arm from the project report"></a>
+      <br><b>4-DOF robotic arm — hardware</b>
+    </td>
+  </tr>
 </table>
 
-## Technical toolkit
+### [UR5e — Intelligent Robotic Manipulation](https://github.com/HassanAliJanjua03/UR5e-Intelligent-Robotic-Manipulation)
 
-![MATLAB](https://img.shields.io/badge/MATLAB-Simulation-245A81?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-222222?style=flat-square&logo=unity&logoColor=white)
+My recent work on a six-axis industrial robot in MuJoCo. I explored forward and inverse kinematics, trajectory generation, robot dynamics and the comparison of PD, PID and computed-torque controllers.
 
-- **Robotics & mechanical engineering:** kinematics, servo actuation, SolidWorks, Simscape, digital twins
-- **Control & automation:** PID, fuzzy logic, Tridium Niagara N4, BACnet, Modbus, DDC, PLC/HMI fundamentals
-- **AI & perception:** machine learning, computer vision and reinforcement learning (current graduate studies)
-- **Programming & modeling:** MATLAB, Simulink, Python, C++
+`Python` · `MuJoCo` · `NumPy`
 
-## Current academic interests
+[Computed-torque demonstration](https://github.com/HassanAliJanjua03/UR5e-Intelligent-Robotic-Manipulation/blob/main/results/engineering/computed.mp4) · [Position-servo demonstration](https://github.com/HassanAliJanjua03/UR5e-Intelligent-Robotic-Manipulation/blob/main/results/engineering/servo.mp4) · [Simulation results](https://github.com/HassanAliJanjua03/UR5e-Intelligent-Robotic-Manipulation/tree/main/results/engineering)
 
-- Robot modeling, simulation and intelligent control
-- Machine vision and robot learning
-- Auxetic metamaterials and mechanical simulation
-- Bio-inspired snake robot design
+### [Digital Twin of a 4-DOF Robot Tower](https://github.com/HassanAliJanjua03/Final-Year-Project)
 
-## Experience & education
+My bachelor's final-year project. We worked on connecting a physical R-P-P-R robot tower with its virtual counterpart in Unity, bringing together mechanical design, motion control and sensor data monitoring.
 
-| Role / qualification | Institution / employer |
+`SolidWorks` · `MATLAB/Simulink` · `Arduino/GRBL` · `ESP32` · `Unity` · `InfluxDB` · `Grafana`
+
+### [4-DOF Robotic Arm](https://github.com/HassanAliJanjua03/4-DOF-Robotic-Arm)
+
+One of my hands-on robotics projects from Air University. We studied the kinematics using Denavit–Hartenberg parameters and MATLAB, then worked with an acrylic robotic arm driven by four servos and an Arduino Uno.
+
+`MATLAB` · `Arduino` · `Robot kinematics`
+
+[Hardware demonstration](https://github.com/HassanAliJanjua03/4-DOF-Robotic-Arm/blob/main/Video.mp4)
+
+## Control systems, mechanical design & signal processing
+
+| Project | What I worked on | Tools |
+| --- | --- | --- |
+| [HVAC Control Using Fuzzy Logic](https://github.com/HassanAliJanjua03/HVAC-System-Using-Fuzzy-Toolbox) | Rule-based control for heating, ventilation and air conditioning | MATLAB, Fuzzy Logic Toolbox |
+| [Water Tank Level Monitoring](https://github.com/HassanAliJanjua03/Water-Level-in-a-Tank) | Pump system modelling and a simulated level-monitoring interface | MATLAB, Simulink |
+| [Ratchet Leadscrew Mechanism](https://github.com/HassanAliJanjua03/Design-and-Analysis-of-a-Ratchet-Leadscrew-Mechanism-) | Mechanical design, mathematical modelling and simulation | MATLAB, Simulink |
+| [Signal Filtering Using Fourier Transforms](https://github.com/HassanAliJanjua03/-Signal-Filtration-using-Fourier-Transforms-in-Matlab) | Noise filtering using FFT and inverse FFT | MATLAB |
+
+## Electronics & programming
+
+<table>
+  <tr>
+    <td width="36%" align="center">
+      <a href="https://github.com/HassanAliJanjua03/HeartBeat-Test"><img src="https://raw.githubusercontent.com/HassanAliJanjua03/HeartBeat-Test/main/PCB.jpg" width="100%" alt="Original fabricated heartbeat-test PCB"></a>
+      <br><sub>My fabricated PCB</sub>
+    </td>
+    <td width="64%" valign="top">
+      <b><a href="https://github.com/HassanAliJanjua03/HeartBeat-Test">Heartbeat Test — Electronics & PCB</a></b>
+      <p>A hands-on electronics project that I worked on myself, from the circuit and PCB layout in Proteus to the physical board.</p>
+      <p>Proteus · ATmega328P · PCB fabrication</p>
+      <a href="https://github.com/HassanAliJanjua03/HeartBeat-Test/blob/main/PCB%20Video.mp4">Project demonstration</a>
+    </td>
+  </tr>
+</table>
+
+| Project | Description |
 | --- | --- |
-| M2 Mechatronics, Machine Vision and Artificial Intelligence | Université d’Évry Paris-Saclay, France |
-| B.E. Mechatronics Engineering | Air University, Islamabad |
-| Controls Engineer / Assistant Team Lead | Blue Sky Automation |
+| [University Management System](https://github.com/HassanAliJanjua03/University-Mangement-System) | An early C++ team project covering student records, CSV file handling, a campus café and Tic-Tac-Toe. |
+| [Bus Reservation System](https://github.com/HassanAliJanjua03/Bus-Reservation-System) | An object-oriented C++ console application for bus registration, seat reservations and route information. |
 
-### Industrial automation experience
+## What I'm working on now
 
-- Building management and control systems engineering using Tridium Niagara N4, BACnet and Modbus.
-- DDC programming, graphics, alarms, histories, trends and remote commissioning support.
-- Progressed to Assistant Team Lead, combining technical delivery and team coordination.
+- **Auxetic structures:** mathematical modelling, re-entrant honeycomb design, finite element analysis and simulation in MATLAB and SolidWorks.
+- **Snake robot:** exploring a servo-driven, bio-inspired robot, including mechanical design, torque calculations and motion modelling.
+- **Intelligent robotics:** building my knowledge of machine vision, machine learning and reinforcement learning through my master's coursework.
 
-**Open to six-month engineering or research internships starting February 2027**, in robotics, control systems, AI, machine vision and industrial automation.
+## Engineering experience
 
-[Explore my repositories](https://github.com/HassanAliJanjua03?tab=repositories)
+**Blue Sky Automation — Controls Engineer / Assistant Team Lead**
+
+I worked on building management and automation projects, including remote commissioning support for Australian projects. My day-to-day work included Tridium Niagara N4, DDC programming, BACnet and Modbus integration, graphics, alarms, histories and trends.
+
+That experience taught me a lot about troubleshooting real systems and working with a team to deliver engineering projects.
+
+## Tools I work with
+
+| Area | Tools and technologies |
+| --- | --- |
+| Robotics & simulation | MATLAB, Simulink, Simscape, MuJoCo, Unity |
+| Mechanical design | SolidWorks, CAD, finite element analysis |
+| Programming | Python, C++, Arduino, C# |
+| Industrial automation | Tridium Niagara N4, BACnet, Modbus, DDC, PLC/HMI fundamentals |
+| Electronics & embedded systems | Arduino, ESP32, Proteus |
+| Data monitoring | InfluxDB, Grafana |
+
+## Education
+
+**M2 — Mechatronics, Machine Vision and Artificial Intelligence**  
+Université d’Évry Paris-Saclay, France | 2026–2027
+
+**B.E. — Mechatronics Engineering**  
+Air University, Islamabad | Completed 2025
+
+---
+
+I'm based in France and interested in opportunities in robotics, control engineering, machine vision and industrial automation. English-speaking; currently learning French.
+
+[Browse all my repositories](https://github.com/HassanAliJanjua03?tab=repositories)
